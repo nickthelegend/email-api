@@ -18,7 +18,7 @@ export default async function handler(req, res) {
 
   try {
     const { data, error } = await resend.emails.send({
-      from: 'events@yourdomain.com',
+      from: 'events@nickthelegend.tech',
       to,
       subject,
       html,
